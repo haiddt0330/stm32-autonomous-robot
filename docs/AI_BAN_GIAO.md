@@ -5,7 +5,7 @@
 - README gốc đã rút gọn cho người xem dự án; bản cũ giữ tại `docs/history/README_original.md`. Xem thêm `docs/ARCHITECTURE.md`, `docs/TESTING.md` và `docs/PORTFOLIO.md`.
 - Test runner dùng chung `tools/host_tools.py`, có `--suite core|pairs|web|v5|legacy|all`; mặc định vẫn chạy tất cả và trả lỗi nếu có ca hỏng. Thêm ma trận 180 lượt của năm cặp vật cản. Chi tiết kiểm thử và lỗi lịch sử ở `docs/TESTING.md`.
 - SVG đọc tọa độ hộp trực tiếp từ trace C++, dùng lại phần bản đồ bằng `<defs>/<use>`. Sinh lại: `python tools/plot_v5_pairs.py`.
-- `python tools/package_portfolio.py` tạo ZIP nguồn trong `dist/`, bỏ cache, log thiết bị và `.git`; tài khoản đích được người dùng xác nhận sau đó là `haiddt0330`. Không đổi remote gốc, không nạp xe.
+- `python tools/package_portfolio.py` tạo ZIP nguồn trong `dist/`, bỏ cache, log thiết bị và `.git`; tài khoản đích là `haiddt0330`. Đã đăng bản portfolio ở `https://github.com/haiddt0330/stm32-autonomous-robot` từ repository tách riêng `portfolio-publish/stm32-autonomous-robot/`. Remote gốc không đổi, không nạp xe.
 - Giữ nguyên hai sửa đổi có sẵn khi bắt đầu: logic MPU dùng encoder dự phòng trong `ne_vat_can_v5.cpp` và BOM trong `v5_config.h`. Build hiện tại: flash 65.168 B, RAM 13.824 B. Ghi chú MPU dừng xe ở tài liệu cũ không còn mô tả đúng working tree này.
 
 Các mục bên dưới là trạng thái lịch sử trước đợt đóng gói.

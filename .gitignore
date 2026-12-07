@@ -21,6 +21,7 @@ dist/
 *.pyc
 .DS_Store
 Thumbs.db
+portfolio-publish/
 .env
 .env.*
 !.env.example

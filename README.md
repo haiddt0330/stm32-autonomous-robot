@@ -12,6 +12,8 @@ Dự án kết hợp firmware điều khiển xe, mô phỏng C++ chạy trên m
 
 **Video chạy thực tế:** sẽ bổ sung sau. Khi đăng video, thêm đường dẫn tại đây theo [hướng dẫn](docs/PORTFOLIO.md).
 
+Repository: https://github.com/haiddt0330/stm32-autonomous-robot
+
 ![Mô phỏng đường tâm xe với năm cặp vật cản](v5_five_pairs.svg)
 
 *Sơ đồ được sinh từ mô phỏng C++, không phải video hoặc đo đạc trên xe thật. Xanh lá: đường tâm xe; cam: vật cản thêm vào; đỏ: điểm dừng. Có thể tạo lại bằng `python tools/plot_v5_pairs.py`.*

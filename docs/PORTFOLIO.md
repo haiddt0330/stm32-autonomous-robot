@@ -2,6 +2,8 @@
 
 Tài khoản đích: `haiddt0330`. Tên repository: `stm32-autonomous-robot`.
 
+Repository đã đăng: https://github.com/haiddt0330/stm32-autonomous-robot
+
 Mô tả ngắn có thể dùng:
 
 > STM32 differential-drive robot with obstacle avoidance, C++ simulation, and a BLE/UART telemetry dashboard.
@@ -18,7 +20,7 @@ python tools/package_portfolio.py
 
 Kết quả: `dist/stm32-autonomous-robot.zip`. Gói chứa mã nguồn, tài liệu, sơ đồ, cấu hình IDE và GitHub Actions; không chứa `.git`, `.pio`, thư viện build, log thiết bị hay cài đặt tài khoản cục bộ. Các bản firmware lịch sử vẫn có để đối chiếu và build lại.
 
-Giải nén ra một thư mục mới rồi tạo repository trống tên `stm32-autonomous-robot` trong tài khoản `haiddt0330`. Mở terminal ở thư mục đã giải nén (nơi có README và `platformio.ini`):
+Nếu cần đăng lại từ ZIP vào một repository trống khác, giải nén ra một thư mục mới và mở terminal ở thư mục đã giải nén (nơi có README và `platformio.ini`):
 
 ```sh
 git init -b main
