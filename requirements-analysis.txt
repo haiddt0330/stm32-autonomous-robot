@@ -1,0 +1,4 @@
+# Optional: serial log capture and tools/plot_route_test.py.
+pyserial>=3.5,<4
+matplotlib>=3.8,<4
+shapely>=2,<3

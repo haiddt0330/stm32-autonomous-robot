@@ -1,0 +1,2 @@
+# Firmware build tool; host simulations use only the Python standard library.
+platformio==6.2.0
