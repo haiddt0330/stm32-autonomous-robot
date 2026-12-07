@@ -10,7 +10,7 @@ Dự án kết hợp firmware điều khiển xe, mô phỏng C++ chạy trên m
 
 ## Demo
 
-**Video chạy thực tế:** sẽ bổ sung sau. Khi đăng video, thêm đường dẫn tại đây theo [hướng dẫn](docs/PORTFOLIO.md).
+**Video demo:** [Xem video Nhóm 3](videos/nhom-3-demo.mp4).
 
 Repository: https://github.com/haiddt0330/stm32-autonomous-robot
 
